@@ -1,0 +1,16 @@
+Customer_ID,Name,Age,City,Purchase_Amount,Gender
+101,Rahul Sharma,22.0,Delhi,1500.0,Male
+102,Priya Verma,25.0,Mumbai,2300.0,Female
+103,Aman Gupta,24.692307692307693,Jaipur,1200.0,Male
+104,Neha Singh,21.0,Mumbai,1800.0,Female
+105,Karan Mehta,28.0,Delhi,3100.0,Male
+106,Simran Kaur,24.0,Chandigarh,2246.4285714285716,Female
+107,Rahul Sharma,22.0,Delhi,1500.0,Male
+108,Arjun Patel,24.692307692307693,Ahmedabad,2700.0,Male
+109,Meera Joshi,26.0,Pune,2000.0,Female
+110,Vikram Rao,31.0,Hyderabad,4500.0,Male
+111,Ananya Das,23.0,Kolkata,1750.0,Unknown
+112,Rohan Singh,27.0,Lucknow,2200.0,Male
+113,Isha Kapoor,29.0,Pune,3400.0,Female
+114,Dev Malhotra,19.0,Delhi,900.0,Male
+115,Sara Khan,24.0,Mumbai,2600.0,Female
